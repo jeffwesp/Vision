@@ -5,3 +5,4 @@ Pillow
 firebase-admin
 google-cloud-storage
 requests
+gunicorn
