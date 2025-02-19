@@ -15,5 +15,6 @@ COPY . .
 EXPOSE 8080
 
 # Use Gunicorn to serve the Flask app.
-CMD ["gunicorn", "-b", "0.0.0.0:8080", "compare_images:app"]
+CMD ["gunicorn", "-b", "0.0.0.0:8080", "--timeout", "220", "compare_images:app"]
+
 
